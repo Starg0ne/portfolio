@@ -1,0 +1,243 @@
+<!--
+ formation.html (English version, page "Background")
+ Le nom du fichier reste formation.html car les liens du CV pointent dessus.
+ Réalisé par Bastien Ham
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Background of Bastien Ham: BUT in Computer Science at IUT d'Orsay, U21 Global Citizens micro-credential, French Baccalauréat in Mathematics and Computer Science, work experience." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Background - Bastien Ham</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="stylesheet" href="../styles/style.css" />
+  <link rel="stylesheet" href="../styles/formation.css" />
+  <script>
+    // Applique le thème sauvegardé avant l'affichage de la page
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') === 'light' ? 'light' : 'dark');
+  </script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">BH<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projets.html">Projects</a></li>
+      <li><a href="formation.html">Background</a></li>
+      <li><a href="initiative.html">Initiatives</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <ul class="nav-btn">
+      <li><button id="theme-toggle" class="btn-nav" aria-label="Switch theme">🌙</button></li>
+      <li><a href="../fr/formation.html" class="btn-nav">FR</a></li>
+      <li><a href="../assets/CV_Bastien_HAM_en.pdf" target="_blank" class="btn-nav">CV</a></li>
+      <li><button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container">
+      <p class="section-label reveal">/ Background</p>
+      <h1 class="section-title reveal">Education & <span class="accent">experience</span></h1>
+      <p class="page-hero-sub reveal">My academic and professional background, from middle school to today.</p>
+    </div>
+  </section>
+
+  <!-- Bandeau recherche de stage -->
+  <section class="recherche-banner">
+    <div class="container">
+      <div class="banner-inner">
+        <div class="banner-dot"></div>
+        <div>
+          <strong>Looking for a software development internship</strong>
+          <p>10 weeks minimum · 3 May to 31 August 2027 · France or abroad</p>
+        </div>
+        <a href="index.html#contact" class="btn-primary">Contact me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline-section">
+    <div class="container">
+      <div class="timeline-cols">
+
+        <!-- FORMATION -->
+        <div class="timeline-col">
+          <div class="section-label">/ Education</div>
+          <h2 class="section-title" style="font-size:1.8rem; margin-bottom:2.5rem;">
+            Studies <span class="accent">& degrees</span>
+          </h2>
+          <div class="timeline">
+
+            <div class="timeline-item future">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-date">2027 → 2028</div>
+                <h3>BUT in Computer Science - 3rd year</h3>
+                <p class="tl-place">IUT d'Orsay · Université Paris-Saclay</p>
+                <p>Application Development track.</p>
+                <div class="tl-tags"><span>Application Development</span></div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="tl-dot active"></div>
+              <div class="tl-content">
+                <div class="tl-date">2026 → 2027 <span class="badge-current">Current</span></div>
+                <h3>BUT in Computer Science - 2nd year</h3>
+                <p class="tl-place">IUT d'Orsay · Université Paris-Saclay</p>
+                <p>
+                  The BUT is a 3-year undergraduate degree (Bachelor of Technology, 180 ECTS).
+                  Application Development track: more advanced object-oriented programming,
+                  databases, web development, project design and team project management (Scrum).
+                </p>
+                <div class="tl-tags">
+                  <span>Application Development</span><span>Java</span><span>SQL</span>
+                  <span>Web</span><span>Git</span><span>Scrum</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-date">2026</div>
+                <h3>U21 Global Citizens micro-credential</h3>
+                <p class="tl-place">Universitas 21 × Common Purpose · online</p>
+                <p>
+                  International leadership programme, taught entirely in English, with students from 29 universities.
+                  Work on the UN Sustainable Development Goals.
+                </p>
+                <div class="tl-tags"><span>Leadership</span><span>In English</span><span>UN SDGs</span></div>
+                <a href="initiative.html" class="intl-link tl-link">See the programme page →</a>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-date">2025 → 2026</div>
+                <h3>BUT in Computer Science - 1st year</h3>
+                <p class="tl-place">IUT d'Orsay · Université Paris-Saclay</p>
+                <p>
+                  General computer science curriculum: algorithms,
+                  OOP (Java, C++), databases (SQL, MySQL, Oracle),
+                  web development, systems and networks, and team projects.
+                </p>
+                <div class="tl-tags">
+                  <span>Java</span><span>Python</span><span>C++</span>
+                  <span>SQL</span><span>HTML/CSS</span><span>Linux</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-date">2025</div>
+                <h3>French Baccalauréat (mention assez bien)</h3>
+                <p class="tl-place">Lycée Louis Bascan · Rambouillet, France</p>
+                <p>
+                  Majors in <strong>Mathematics</strong> and <strong>Computer Science</strong> (NSI).
+                  Options: advanced mathematics and Latin.
+                </p>
+                <div class="tl-tags"><span>Mathematics</span><span>Computer Science</span><span>Latin</span></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- EXPÉRIENCES -->
+        <div class="timeline-col">
+          <div class="section-label">/ Experience</div>
+          <h2 class="section-title" style="font-size:1.8rem; margin-bottom:2.5rem;">
+            Work <span class="accent">experience</span>
+          </h2>
+          <div class="timeline">
+
+            <div class="timeline-item future">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-date">May 2027 → August 2027</div>
+                <h3>Software development internship</h3>
+                <p class="tl-place">Company wanted · France or abroad</p>
+                <p>10 weeks minimum, between 3 May and 31 August 2027. Actively looking.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-date">July 2026 → August 2026</div>
+                <h3>Sales assistant</h3>
+                <p class="tl-place">U Express · Les Essarts-le-Roi, France</p>
+                <p>
+                  Welcoming and advising customers, stocking and facing shelves, managing an aisle.
+                  My first real job, working in a team and with the public.
+                </p>
+                <div class="tl-tags">
+                  <span>Customer service</span><span>Teamwork</span><span>Autonomy</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-date">2021</div>
+                <h3>School work-experience placement</h3>
+                <p class="tl-place">Airbus Defence and Space · Élancourt, France</p>
+                <p>
+                  A week discovering aerospace engineering jobs: shadowing technical teams
+                  and seeing how a large industrial group works.
+                  It pushed my curiosity towards science and computer science.
+                </p>
+                <div class="tl-tags"><span>Aerospace</span><span>Discovery</span></div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- CERTIFICATION -->
+          <div class="section-label" style="margin-top:3rem;">/ Certification</div>
+          <div class="certif-card">
+            <div class="certif-icon">🏅</div>
+            <div>
+              <h3>EF SET - English C1</h3>
+              <p>Standardised online English test (EF SET), score of 73/100.</p>
+            </div>
+            <div class="certif-score">73<span>/100</span><br><a href="https://cert.efset.org/fr/PuwLLu" target="_blank" class="intl-link">Certificate →</a></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="nav-logo">BH<span class="dot">.</span></span>
+      <p>Bastien Ham · 2026</p>
+      <div class="footer-links">
+        <a href="https://github.com/Starg0ne" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/bastien-ham-fr/" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

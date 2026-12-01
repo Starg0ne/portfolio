@@ -1,0 +1,417 @@
+<!--
+ projets.html (English version)
+ Réalisé par Bastien Ham
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Projects by Bastien Ham: voting platform, Java Swing app, C++ SDL2 game, award-winning billiards game (Trophées NSI), Code Game Jam, portfolio." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects - Bastien Ham</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="stylesheet" href="../styles/style.css" />
+  <link rel="stylesheet" href="../styles/projets.css" />
+  <script>
+    // Applique le thème sauvegardé avant l'affichage de la page
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') === 'light' ? 'light' : 'dark');
+  </script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">BH<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projets.html">Projects</a></li>
+      <li><a href="formation.html">Background</a></li>
+      <li><a href="initiative.html">Initiatives</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <ul class="nav-btn">
+      <li><button id="theme-toggle" class="btn-nav" aria-label="Switch theme">🌙</button></li>
+      <li><a href="../fr/projets.html" class="btn-nav">FR</a></li>
+      <li><a href="../assets/CV_Bastien_HAM_en.pdf" target="_blank" class="btn-nav">CV</a></li>
+      <li><button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button></li>
+    </ul>
+  </nav>
+
+  <!-- Bannière -->
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container">
+      <p class="section-label reveal">/ Projects</p>
+      <h1 class="section-title reveal">My <span class="accent">projects</span></h1>
+      <p class="page-hero-sub reveal">
+        Coursework, competitions, personal projects: everything I've worked on, from the most recent to the oldest.
+      </p>
+    </div>
+  </section>
+
+  <!-- Filtre -->
+  <section class="filter-bar">
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="jeu">Games</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="perso">Personal</button>
+        <button class="filter-btn" data-filter="cours">Coursework</button>
+        <button class="filter-btn" data-filter="concours">Competitions</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Liste des projets -->
+  <!-- Les id (S3SAE, SAE1256, S101, billard...) sont utilisés par les liens du CV : ne pas les changer -->
+  <section class="projects-full">
+    <div class="container">
+
+      <!-- PLATEFORME DE VOTE -->
+      <!-- A COMPLÉTER : lien vers le code, captures d'écran -->
+      <article class="project-full" data-cat="web cours" id="S3SAE">
+        <div class="project-full-header">
+          <div>
+            <h2>Voting platform</h2>
+            <div class="project-year-tag">2026 · IUT d'Orsay · 2nd year</div>
+          </div>
+          <div class="project-status inprogress">Ongoing</div>
+        </div>
+        <div class="project-full-body">
+          <p>
+            University project, team of 3: a web voting platform, built from a requirements specification.
+          </p>
+          <ul>
+            <li>I designed the database with the <strong>Merise</strong> method, from the specification.</li>
+            <li>I'm building the web interface.</li>
+          </ul>
+          <div class="project-details">
+            <div class="detail-item">
+              <span class="detail-label">Stack</span>
+              <div class="project-tags"><span>SQL</span><span>Merise</span><span>HTML</span><span>CSS</span></div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Team</span>
+              <span class="detail-val">3 people</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PORTFOLIO -->
+      <article class="project-full" data-cat="web perso" id="portfolio">
+        <div class="project-full-header">
+          <div>
+            <h2>This portfolio</h2>
+            <div class="project-year-tag">2026 · Personal project</div>
+          </div>
+          <div class="project-status inprogress">Ongoing</div>
+        </div>
+        <div class="project-full-body">
+          <p>
+            The site you're reading, hand-coded in HTML, CSS and JavaScript, with no framework.
+            It's bilingual (French/English), works on small screens, has a dark and a light theme,
+            and the Projects page can be filtered by category.
+          </p>
+          <p>
+            The goal: a place of my own to show my work while I look for an internship.
+          </p>
+          <div class="project-details">
+            <div class="detail-item">
+              <span class="detail-label">Stack</span>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Hosting</span>
+              <span class="detail-val">GitHub Pages</span>
+            </div>
+          </div>
+          <a href="https://github.com/Starg0ne/portfolio" target="_blank" class="btn-ghost">GitHub →</a>
+        </div>
+      </article>
+
+      <!-- APPLICATION DE SUIVI DE FILMS -->
+      <!-- A COMPLÉTER : lien vers le code, captures d'écran -->
+      <article class="project-full" data-cat="cours" id="SAE1256">
+        <div class="project-full-header">
+          <div>
+            <h2>Film-tracking app in Java</h2>
+            <div class="project-year-tag">2026 · IUT d'Orsay · 1st year</div>
+          </div>
+          <div class="project-status done">Completed</div>
+        </div>
+        <div class="project-full-body">
+          <p>
+            A <strong>Java Swing</strong> desktop app, built by a team of 3. Users log the films they've watched
+            with a rating and a review, and a friend system lets them browse their friends' lists.
+          </p>
+          <ul>
+            <li>Co-wrote the requirements specification.</li>
+            <li>Developed the back end and the front end.</li>
+            <li>Data stored in JSON, version control on GitLab.</li>
+          </ul>
+          <div class="project-details">
+            <div class="detail-item">
+              <span class="detail-label">Stack</span>
+              <div class="project-tags"><span>Java</span><span>Swing</span><span>JSON</span><span>GitLab</span></div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Team</span>
+              <span class="detail-val">3 people</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CODE GAME JAM -->
+      <article class="project-full" data-cat="jeu perso" id="cgj">
+        <div class="project-full-header">
+          <div>
+            <div class="project-badge">🎮 Playable on itch.io</div>
+            <h2>The Amazing Adventure of Ubuntu Cheval - Code Game Jam</h2>
+            <div class="project-year-tag">2026 · IUT d'Orsay</div>
+          </div>
+          <div class="project-status done">Completed</div>
+        </div>
+        <div class="project-full-body">
+          <p>
+            A platformer prototype made by a team of 5 in <strong>30 hours</strong>, in Godot.
+            The theme was "La fête des clics" (The Click Party): you play a mouse cursor riding a horse, and everything is done with the mouse
+            (right click to jump, left click to move towards the cursor, plus a grappling hook).
+          </p>
+          <p>
+            I worked on designing the gameplay and mechanics. Thirty hours forces you to decide fast
+            and to drop whatever won't be ready in time.
+          </p>
+          <div class="project-details">
+            <div class="detail-item">
+              <span class="detail-label">Stack</span>
+              <div class="project-tags"><span>Godot</span><span>GDScript</span></div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Team</span>
+              <span class="detail-val">5 people</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Duration</span>
+              <span class="detail-val">30 hours</span>
+            </div>
+          </div>
+          <div class="project-btns">
+            <a href="https://astral-panda.itch.io/the-amazing-adventure-of-ubuntu-cheval-click-edition" target="_blank" class="btn-ghost">Play it (itch.io) →</a>
+            <a href="https://github.com/Starg0ne/CGJ-Ubuntu-Cheval-" target="_blank" class="btn-ghost">GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ComWave Web project -->
+      <article class="project-full" data-cat="web cours" id="comwave">
+        <div class="project-full-header">
+          <div>
+            <h2>À la Croisée des Mondes - travel agency website</h2>
+            <div class="project-year-tag">2026 · IUT d'Orsay · 1st year (module S1.06)</div>
+          </div>
+          <div class="project-status done">Completed</div>
+        </div>
+        <div class="project-full-body">
+          <p>
+            First-semester project, in a team of 2: invent a travel agency and create everything that goes with it
+            (name, logo, visual identity), then its website. Our agency sells trips to imaginary worlds.
+          </p>
+          <ul>
+            <li>I coded the home page and the destinations page.</li>
+            <li>I organised the project's folder structure and split the CSS into several files.</li>
+            <li>I ran every page through the W3C validator.</li>
+          </ul>
+          <div class="project-details">
+            <div class="detail-item">
+              <span class="detail-label">Stack</span>
+              <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Team</span>
+              <span class="detail-val">2 people</span>
+            </div>
+          </div>
+          <a href="https://github.com/Starg0ne/ComWaveWebSite" target="_blank" class="btn-ghost">GitHub →</a>
+        </div>
+      </article>
+
+      <!-- JEU 2D C++ SDL2 -->
+      <!-- A COMPLÉTER : lien vers le code, captures d'écran -->
+      <article class="project-full" data-cat="jeu cours" id="S101">
+        <div class="project-full-header">
+          <div>
+            <h2>2D game in C++ with SDL2</h2>
+            <div class="project-year-tag">2025 · IUT d'Orsay · 1st year</div>
+          </div>
+          <div class="project-status done">Completed</div>
+        </div>
+        <div class="project-full-body">
+          <p>
+            A complete 2D game in <strong>C++</strong> with the <strong>SDL2</strong> library, in a team of 2:
+            player movement and an autonomous enemy driven by a set of rules.
+          </p>
+          <div class="project-details">
+            <div class="detail-item">
+              <span class="detail-label">Stack</span>
+              <div class="project-tags"><span>C++</span><span>SDL2</span></div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Team</span>
+              <span class="detail-val">2 people</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Billard Ultimate -->
+      <article class="project-full featured" data-cat="jeu perso concours" id="billard">
+        <div class="project-full-header">
+          <div>
+            <div class="project-badge">🏆 Regional winner · Trophées NSI</div>
+            <h2>2D billiards game</h2>
+            <div class="project-year-tag">2025 · Lycée Louis Bascan, Rambouillet</div>
+          </div>
+          <div class="project-status done">Completed</div>
+        </div>
+        <div class="project-full-body">
+          <p>
+            A two-player billiards game in Python with Pygame, built by a team of 5 for the
+            <strong>Trophées NSI</strong>, a French national computer science competition for high-school students:
+            graphical interface, collision and bounce physics, a scoreboard saved in JSON, a rules screen and settings.
+          </p>
+          <p>
+            Result: <strong>regional winner</strong>, best final-year project.
+            My first complete Python project, and my first programming competition.
+          </p>
+          <div class="project-details">
+            <div class="detail-item">
+              <span class="detail-label">Stack</span>
+              <div class="project-tags"><span>Python</span><span>Pygame</span><span>OOP</span><span>JSON</span></div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Team</span>
+              <span class="detail-val">5 people</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Duration</span>
+              <span class="detail-val">Several weeks</span>
+            </div>
+          </div>
+          <div class="project-btns">
+            <a href="https://github.com/Starg0ne/billard-game-ultimate-python-project" target="_blank" class="btn-ghost">GitHub →</a>
+            <a href="https://tube-sciences-technologies.apps.education.fr/w/sRnvoVa71f7es3j7vVPGrd" target="_blank" class="btn-ghost">Presentation video (in French) →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- NUIT DU CODE -->
+      <!-- A COMPLÉTER : nom des jeux, liens -->
+      <article class="project-full" data-cat="jeu perso" id="nuitducode">
+        <div class="project-full-header">
+          <div>
+            <h2>Nuit du Code</h2>
+            <div class="project-year-tag">2024 and 2025 · 6-hour game jam</div>
+          </div>
+          <div class="project-status done">Completed</div>
+        </div>
+        <div class="project-full-body">
+          <p>
+            Two editions of the <strong>Nuit du Code</strong>, a <strong>6-hour</strong> game jam:
+            each time, building a video game as a team, from the idea to a playable version.
+          </p>
+          <div class="project-details">
+            <div class="detail-item">
+              <span class="detail-label">Editions</span>
+              <span class="detail-val">2024, 2025</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Duration</span>
+              <span class="detail-val">6 hours</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Olympiades NSI 2024 -->
+      <article class="project-full featured" data-cat="concours" id="olympiade">
+        <div class="project-full-header">
+          <div>
+            <div class="project-badge">🏆 Excellence award · Académie de Versailles</div>
+            <h2>NSI Academic Olympiad</h2>
+            <div class="project-year-tag">2024 · Lycée Louis Bascan, Rambouillet</div>
+          </div>
+          <div class="project-status done">Completed</div>
+        </div>
+        <div class="project-full-body">
+          <p>
+            <strong>Excellence award</strong> in the practical exam, in a team of 2, at the <strong>2024 NSI Academic Olympiad</strong>,
+            a computer science competition run by the Académie de Versailles (the regional education authority).
+          </p>
+          <div class="project-details">
+            <div class="detail-item">
+              <span class="detail-label">Award</span>
+              <span class="detail-val">Excellence award</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Team</span>
+              <span class="detail-val">2 people</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Level</span>
+              <span class="detail-val">Académie de Versailles</span>
+            </div>
+          </div>
+          <div class="project-btns">
+            <button onclick="ouvrirModal()" class="btn-ghost">View the diploma</button>
+            <a href="https://sciences-informatiques.ac-versailles.fr/IMG/pdf/palmares_des_olympiades_academiques_de_nsi.pdf" target="_blank" class="btn-ghost">Official results (in French) →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="projects-cta">
+    <div class="container">
+      <div class="cta-inner">
+        <h2>Got an <span class="accent">internship?</span></h2>
+        <p>I'm looking for a software development internship of 10 weeks minimum, between 3 May and 31 August 2027, in France or abroad. Send me an email.</p>
+        <div class="cta-btns">
+          <a href="index.html#contact" class="btn-primary">Contact me</a>
+          <a href="https://github.com/Starg0ne" target="_blank" class="btn-ghost">My GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="nav-logo">BH<span class="dot">.</span></span>
+      <p>Bastien Ham · 2026</p>
+      <div class="footer-links">
+        <a href="https://github.com/Starg0ne" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/bastien-ham-fr/" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Diplôme des Olympiades (fenêtre qui s'ouvre avec "View the diploma") -->
+  <div id="diplome-modal" class="modal">
+    <img src="../assets/Diplome_Olympiades_NSI.png" alt="NSI Academic Olympiad diploma">
+    <p class="modal-hint">Click or scroll to close</p>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+/*
+formation.css (page Parcours)
+Réalisé par Bastien Ham
+
+Dernière update : 01/12/2026
+*/
+
+.timeline-section {
+  padding: 5rem 0 7rem;
+  background: var(--bg);
+}
+
+/* ---- TIMELINE LAYOUT ---- */
+.timeline-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+.timeline-col {
+  position: relative;
+}
+
+/* ---- TIMELINE ---- */
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+/* Trait vertical de la frise */
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 8px;
+  bottom: 0;
+  width: 1px;
+  background: var(--accent);
+  opacity: 0.3;
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 2.5rem;
+}
+.timeline-item:last-child { margin-bottom: 0; }
+.tl-dot {
+  position: absolute;
+  left: -2.4rem;
+  top: 6px;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--bg3);
+  border: 2px solid var(--text-dim);
+  transition: all var(--transition);
+}
+.tl-dot.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  animation: pulse 2s infinite;
+}
+.timeline-item.future .tl-dot {
+  background: var(--bg);
+  border-color: var(--accent);
+  border-style: dashed;
+}
+.timeline-item.future .tl-content {
+  opacity: 0.7;
+}
+.tl-date {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.badge-current {
+  background: var(--accentbis);
+  color: var(--rose);
+  border: 1px solid var(--accentopa);
+  padding: 0.15rem 0.5rem;
+  border-radius: 100px;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+}
+.tl-content h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+.tl-place {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  margin-bottom: 0.7rem;
+}
+.tl-content p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin-bottom: 0.8rem;
+}
+.tl-content p strong { color: var(--text); }
+.tl-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.tl-tags span {
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  color: var(--text-muted);
+}
+.tl-link {
+  display: inline-block;
+  margin-top: 0.6rem;
+}
+
+/* ---- CERTIFICATION ---- */
+.certif-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  margin-top: 1rem;
+}
+.certif-icon { font-size: 2.2rem; flex-shrink: 0; }
+.certif-card h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.4rem; }
+.certif-card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; }
+.certif-score {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent);
+  flex-shrink: 0;
+  text-align: right;
+}
+.certif-score span { font-size: 0.9rem; }
+.certif-score a { font-size: 0.85rem; }
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 900px) {
+  .timeline-cols { grid-template-columns: 1fr; gap: 3rem; }
+}
+@media (max-width: 600px) {
+  .certif-card { flex-direction: column; text-align: center; }
+  .certif-score { margin-left: 0; text-align: center; }
+}
