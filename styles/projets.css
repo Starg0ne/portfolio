@@ -1,0 +1,200 @@
+/*
+projets.css
+Réalisé par Bastien Ham
+
+Dernière update : 01/12/2026
+*/
+
+/* ---- FILTER BAR ---- */
+.filter-bar {
+  padding: 2rem 0;
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 60px;
+  z-index: 50;
+}
+.filters {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+.filter-btn {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all var(--transition);
+  letter-spacing: 0.05em;
+}
+.filter-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.filter-btn.active {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+}
+
+/* ---- PROJECTS FULL LIST ---- */
+.projects-full {
+  padding: 4rem 0 6rem;
+  background: var(--bg);
+}
+.projects-full .container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ---- PROJECT FULL CARD ---- */
+.project-full {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 2.5rem;
+  transition: all var(--transition);
+  scroll-margin-top: 180px; /* arrivée par un lien #id (depuis le CV) : la carte n'est pas cachée sous la nav + les filtres */
+}
+.project-full.hidden {
+  display: none;
+}
+/* Survol : un trait couleur accent apparaît à gauche, comme un marque-page */
+.project-full:hover {
+  border-color: var(--accentopa);
+  box-shadow: -5px 0 0 var(--accent);
+}
+.project-full.featured {
+  border-color: var(--accentopa);
+  box-shadow: var(--glow);
+}
+.project-full.featured:hover {
+  box-shadow: -5px 0 0 var(--accent), var(--glow);
+}
+.project-full-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+.project-full-header h2 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin: 0.3rem 0;
+  line-height: 1.25;
+}
+.project-year-tag {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+.project-status {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 100px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.project-status.done {
+  background: var(--greenopa);
+  color: var(--lightgreen);
+  border: 1px solid var(--greenbis);
+}
+.project-status.inprogress {
+  background: var(--accentbis);
+  color: var(--rose);
+  border: 1px solid var(--accentopa);
+}
+.project-status.prevu {
+  background: rgba(204, 202, 63, 0.1);
+  color: #ccca3f;
+  border: 1px solid rgb(141, 111, 11);
+}
+.project-full-body p {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+.project-full-body p strong { color: var(--text); }
+.project-full-body ul {
+  list-style: disc;
+  padding-left: 1.3rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+.project-full-body li { margin-bottom: 0.3rem; }
+.project-details {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.detail-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.detail-val {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+.project-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.project-btns .btn-ghost { margin-left: 0; }
+
+/* ---- CTA ---- */
+.projects-cta {
+  padding: 6rem 0;
+  background: var(--bg3);
+  border-top: 1px solid var(--border);
+}
+.cta-inner {
+  max-width: 600px;
+}
+.cta-inner h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+.cta-inner p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.75;
+}
+.cta-btns {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 768px) {
+  .filter-bar { top: 52px; padding: 1.2rem 0; }
+}
+@media (max-width: 640px) {
+  .project-full { padding: 1.8rem 1.4rem; }
+  .project-full-header { flex-direction: column; }
+  .project-details { flex-direction: column; gap: 1rem; }
+}

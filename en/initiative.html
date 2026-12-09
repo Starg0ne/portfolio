@@ -1,0 +1,167 @@
+<!--
+ initiative.html (English version)
+ Réalisé par Bastien Ham
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Bastien Ham - Universitas 21 Global Citizens programme, micro-credential in global citizenship and sustainable development." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Initiatives - Bastien Ham</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="stylesheet" href="../styles/style.css" />
+  <link rel="stylesheet" href="../styles/initiative.css" />
+  <script>
+    // Applique le thème sauvegardé avant l'affichage de la page
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') === 'light' ? 'light' : 'dark');
+  </script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">BH<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projets.html">Projects</a></li>
+      <li><a href="formation.html">Background</a></li>
+      <li><a href="initiative.html">Initiatives</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <ul class="nav-btn">
+      <li><button id="theme-toggle" class="btn-nav" aria-label="Switch theme">🌙</button></li>
+      <li><a href="../fr/initiative.html" class="btn-nav">FR</a></li>
+      <li><a href="../assets/CV_Ham_Bastien_EN.pdf" target="_blank" class="btn-nav">CV</a></li>
+      <li><button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container">
+      <p class="section-label reveal">/ International experience</p>
+      <h1 class="section-title reveal">Universitas 21 Global <span class="accent">Citizens</span></h1>
+      <p class="page-hero-sub reveal">International leadership and global citizenship programme - Universitas 21 × Common Purpose.</p>
+    </div>
+  </section>
+
+  <!-- Bandeau recherche de stage -->
+  <section class="recherche-banner">
+    <div class="container">
+      <div class="banner-inner">
+        <div class="banner-dot"></div>
+        <div>
+          <strong>Looking for a software development internship</strong>
+          <p>10 weeks minimum · 3 May to 31 August 2027 · France or abroad</p>
+        </div>
+        <a href="index.html#contact" class="btn-primary">Contact me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENU PRINCIPAL -->
+  <section class="initiative-section">
+    <div class="container">
+      <div class="initiative-grid">
+
+        <!-- COLONNE GAUCHE : texte -->
+        <div class="initiative-text">
+          <div class="section-label">/ About the programme</div>
+          <h2 class="section-title" style="font-size:1.8rem;">
+            What I <span class="accent">took from it</span>
+          </h2>
+
+          <p>
+            I was part of an international team put together by
+            <strong>Common Purpose</strong> and <strong>Universitas 21</strong>, a network of 29 universities
+            around the world, to work with students from all over the globe
+            on the UN Sustainable Development Goals. The whole programme was in English.
+          </p>
+          <p>
+            These exchanges helped me look at global issues from several angles at once,
+            highlighting the obstacles and the levers for real change.
+            At the end of the programme, I was awarded the <strong>Global Citizen micro-credential</strong>.
+          </p>
+          <p>
+            Throughout the programme, I completed modules and assessments and took part in video sessions,
+            with a particular focus on <strong>SDG 14 - Life Below Water</strong>.
+            I learned how much it matters to bring in different points of view, to target efforts where
+            they're needed most, to rely on real testimonies and not to act alone.
+          </p>
+          <p>
+            I'm grateful for the conversations I had and the people I met, and I intend to build on this
+            experience in my future international work.
+          </p>
+
+          <div class="initiative-meta">
+            <div class="meta-tag">
+              <span class="meta-label">Organisers</span>
+              <span>Universitas 21 × Common Purpose</span>
+            </div>
+            <div class="meta-tag">
+              <span class="meta-label">Format</span>
+              <span>Online programme · 3 weeks · in English</span>
+            </div>
+            <div class="meta-tag">
+              <span class="meta-label">Focus</span>
+              <span>SDG 14 · UN SDGs</span>
+            </div>
+            <div class="meta-tag">
+              <span class="meta-label">Outcome</span>
+              <span>Global Citizen micro-credential (2026)</span>
+            </div>
+            <div class="meta-tag">
+              <span class="meta-label">Website</span>
+              <a href="https://universitas21.com/opportunities/for-students/globalcitizens/" target="_blank" class="intl-link">universitas21.com/globalcitizens</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COLONNE DROITE : logo + certificat -->
+        <div class="initiative-visuals">
+          <div class="logo-block">
+            <img src="../assets/Universitas_21_Global_Citizenship.png" alt="Universitas 21 Global Citizenship logo" class="u21-logo" />
+          </div>
+          <div class="certif-block">
+            <div class="certif-label">Certificate awarded (click to enlarge)</div>
+            <img
+              src="../assets/Certificat_U21_Global_Citizen_Ham_Bastien.png"
+              alt="U21 Global Citizen certificate - Bastien Ham"
+              class="certif-img"
+              onclick="ouvrirModal()"
+            />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="nav-logo">BH<span class="dot">.</span></span>
+      <p>Bastien Ham · 2026</p>
+      <div class="footer-links">
+        <a href="https://github.com/Starg0ne" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/bastien-ham-fr/" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Certificat en grand -->
+  <div id="diplome-modal" class="modal">
+    <img src="../assets/Certificat_U21_Global_Citizen_Ham_Bastien.png" alt="Universitas 21 Global Citizenship certificate">
+    <p class="modal-hint">Click or scroll to close</p>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

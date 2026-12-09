@@ -1,0 +1,425 @@
+<!--
+ index.html
+ Réalisé par Bastien Ham
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Portfolio de Bastien Ham, étudiant en BUT Informatique à l'IUT d'Orsay (Université Paris-Saclay). Recherche un stage en développement de 10 semaines minimum, du 3 mai au 31 août 2027." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bastien Ham - Portfolio</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="stylesheet" href="../styles/style.css" />
+  <script>
+    // Applique le thème sauvegardé avant l'affichage de la page
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') === 'light' ? 'light' : 'dark');
+  </script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">BH<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="projets.html">Projets</a></li>
+      <li><a href="formation.html">Parcours</a></li>
+      <li><a href="initiative.html">Initiatives</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <ul class="nav-btn">
+      <li><button id="theme-toggle" class="btn-nav" aria-label="Changer de thème">🌙</button></li>
+      <li><a href="../en/index.html" class="btn-nav">EN</a></li>
+      <li><a href="../assets/CV_Ham_Bastien_FR.pdf" target="_blank" class="btn-nav">CV</a></li>
+      <li><button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span> <!-- Apparaît seulement sur petit écran : 3 traits -->
+      </button></li>
+    </ul>
+  </nav>
+
+  <!-- Bannière -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">Étudiant en BUT Informatique · Stage en développement 2027</p>
+      <h1 class="hero-title reveal">
+        Bastien<br/><span class="accent">Ham</span>
+      </h1>
+      <p class="hero-sub reveal">
+        BUT Informatique (2e année) - IUT d'Orsay - Université Paris-Saclay
+      </p>
+      <div class="hero-cta reveal">
+        <a href="projets.html" class="btn-primary">Voir mes projets</a>
+      </div>
+      <div class="hero-socials reveal">
+        <!-- Icônes en SVG (dessin vectoriel) : leur couleur suit celle du texte (currentColor) -->
+        <a href="https://github.com/Starg0ne" target="_blank" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/bastien-ham-fr/" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Section À PROPOS -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">/ À propos</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Qui suis-je<span class="accent"> ?</span></h2>
+          <p>
+            Je m'appelle Bastien, étudiant en <strong>2e année de BUT Informatique à l'IUT d'Orsay</strong> (Université Paris-Saclay),
+            parcours Réalisation d'applications. Je code depuis le collège, d'abord par curiosité, maintenant parce que c'est devenu quelque chose que j'aime faire.
+          </p>
+          <p>
+            Je cherche un <strong>stage en développement de 10 semaines minimum</strong>, entre le <strong>3 mai et le 31 août 2027</strong>,
+            pour valider ma 2e année. En France ou à l'étranger.
+          </p>
+          <p>
+            Ce qui m'attire : les projets concrets, ceux qui servent à quelque chose - des outils, des jeux, des interfaces.
+            Presque tout ce que j'ai fait jusqu'ici, je l'ai fait en équipe et avec une date de rendu.
+          </p>
+          <div class="about-meta">
+            <div class="meta-item">
+              <span class="meta-icon">📍</span>
+              <span>Orsay (91) · Mobile en France et à l'étranger</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon">📬</span>
+              <a href="mailto:pro.bastien.ham@protonmail.com">pro.bastien.ham@protonmail.com</a>
+            </div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="card-inner">
+            <div class="card-avatar">BH</div>
+            <div class="card-status">
+              <span class="status-dot"></span>
+              Disponible du 3 mai au 31 août 2027
+            </div>
+            <div class="card-tags">
+              <span>Java</span><span>Python</span><span>C++</span>
+              <span>SQL</span><span>Git</span><span>Linux</span>
+            </div>
+            <a href="../assets/CV_Ham_Bastien_FR.pdf" target="_blank" class="btn-primary full-width">Voir le CV</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section COMPÉTENCES (mêmes catégories que le CV) -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-label">/ Compétences</div>
+      <h2 class="section-title">Ce que je <span class="accent">sais faire</span></h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Langages</h3>
+          <div class="skill-pills">
+            <span>Java</span><span>Python</span><span>C++</span>
+            <span>JavaScript</span><span>PHP</span><span>Programmation orientée objet</span>
+          </div>
+          <p class="skill-note">Notions : C, C#</p>
+        </div>
+        <div class="skill-category">
+          <h3>Bibliothèques & moteurs</h3>
+          <div class="skill-pills">
+            <span>Swing</span><span>Pygame</span><span>SDL2</span>
+            <span>Godot</span><span>Unity</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Bases de données</h3>
+          <div class="skill-pills">
+            <span>SQL</span><span>MySQL</span><span>Oracle</span>
+            <span>Triggers</span><span>Procédures</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Web, systèmes & réseaux</h3>
+          <div class="skill-pills">
+            <span>HTML</span><span>CSS responsive</span>
+            <span>Linux</span><span>Raspberry Pi</span>
+            <span>DHCP</span><span>DNS</span><span>SSH</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Outils & méthodes</h3>
+          <div class="skill-pills">
+            <span>Git</span><span>GitHub</span><span>GitLab</span><span>VS Code</span>
+            <span>Merise</span><span>UML</span><span>Scrum</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Langues</h3>
+          <div class="lang-item">
+            <span>Français</span>
+            <span class="lang-level">Langue maternelle</span>
+          </div>
+          <div class="lang-item">
+            <span>Anglais</span>
+            <span class="lang-level">Courant (C1)</span>
+          </div>
+          <div class="lang-item">
+            <span>Espagnol</span>
+            <span class="lang-level">Intermédiaire (B1)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Section MISE EN AVANT : les 3 choses que je veux montrer en premier, même si elles ne sont pas récentes -->
+  <section class="selection-preview" id="miseAvant">
+    <div class="container">
+      <div class="section-label">/ Mise en avant</div>
+      <h2 class="section-title">Ma <span class="accent">sélection</span></h2>
+      <p class="selection-intro">Pas forcément les plus récents : ceux dont je suis le plus fier.</p>
+      <div class="selection-grid">
+        <article class="project-card featured">
+          <a href="projets.html#billard" class="project-link" aria-label="Jeu de billard 2D"></a>
+          <div class="project-badge">🏆 Lauréat Trophées NSI</div>
+          <div class="project-year">2025</div>
+          <h3>Jeu de billard 2D</h3>
+          <p>Jeu de billard en Python avec Pygame, à 5 au lycée. Physique des collisions et des rebonds,
+            interface graphique complète. Prix du meilleur projet niveau terminale.</p>
+          <div class="project-tags"><span>Python</span><span>Pygame</span><span>POO</span></div>
+        </article>
+
+        <article class="project-card featured">
+          <a href="projets.html#cgj" class="project-link" aria-label="Code Game Jam"></a>
+          <div class="project-badge">🎮 Jouable sur itch.io</div>
+          <div class="project-year">2026</div>
+          <h3>Code Game Jam : Ubuntu Cheval</h3>
+          <p>Un jeu de plateforme qui se joue uniquement à la souris, fait en 30 heures à 5 sur Godot.
+            J'ai travaillé sur la conception du gameplay et des mécaniques.</p>
+          <div class="project-tags"><span>Godot</span><span>GDScript</span><span>30 h</span></div>
+        </article>
+
+        <article class="project-card featured">
+          <a href="projets.html#olympiade" class="project-link" aria-label="Olympiades de NSI"></a>
+          <div class="project-badge">🏆 Mention Excellence</div>
+          <div class="project-year">2024</div>
+          <h3>Olympiades académiques de NSI</h3>
+          <p>Mention Excellence à l'épreuve pratique, en binôme, aux Olympiades de NSI
+            de l'Académie de Versailles.</p>
+          <div class="project-tags"><span>NSI</span><span>Binôme</span><span>Concours</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Section PROJETS (aperçu) : les 3 plus récents -->
+  <section class="projects-preview" id="projets">
+    <div class="container">
+      <div class="section-label">/ Projets</div>
+      <div class="projects-header">
+        <h2 class="section-title">Mes derniers <span class="accent">projets</span></h2>
+        <a href="projets.html" class="btn-ghost">Voir tout →</a>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <a href="projets.html#S3SAE" class="project-link" aria-label="Plateforme de vote"></a>
+          <div class="project-year">2026 · en cours</div>
+          <h3>Plateforme de vote</h3>
+          <p>Projet de BUT à 3. J'ai modélisé la base de données avec Merise à partir du cahier des charges
+            et je développe l'interface web.</p>
+          <div class="project-tags"><span>SQL</span><span>Merise</span><span>Web</span></div>
+        </article>
+        <article class="project-card">
+          <a href="projets.html#portfolio" class="project-link" aria-label="Portfolio"></a>
+          <div class="project-year">2026 · en cours</div>
+          <h3>Ce portfolio</h3>
+          <p>Site bilingue français/anglais codé à la main en HTML, CSS et JavaScript, sans framework.
+            Hébergé sur GitHub Pages.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        </article>
+        <article class="project-card">
+          <a href="projets.html#SAE1256" class="project-link" aria-label="Application de suivi de films"></a>
+          <div class="project-year">2026</div>
+          <h3>Suivi de films en Java</h3>
+          <p>Application Java Swing à 3 : on note les films vus, on écrit un avis et on consulte les listes de ses amis.</p>
+          <div class="project-tags"><span>Java</span><span>Swing</span><span>JSON</span></div>
+        </article>
+      </div>
+      <p class="projects-note">Tous mes projets :</p>
+      <!-- CARROUSEL PROJETS : la liste est écrite 2 fois (voir style.css) -->
+      <div class="projects-carousel-wrapper">
+        <div class="projects-carousel" id="projectsCarousel">
+          <a href="projets.html#S3SAE" class="carousel-item">Plateforme de vote</a>
+          <a href="projets.html#portfolio" class="carousel-item">Portfolio</a>
+          <a href="projets.html#SAE1256" class="carousel-item">Suivi de films</a>
+          <a href="projets.html#cgj" class="carousel-item">Code Game Jam</a>
+          <a href="projets.html#comwave" class="carousel-item">ComWave</a>
+          <a href="projets.html#S101" class="carousel-item">Jeu C++ SDL2</a>
+          <a href="projets.html#billard" class="carousel-item">Billard 2D</a>
+          <a href="projets.html#nuitducode" class="carousel-item">Nuit du Code</a>
+          <a href="projets.html#olympiade" class="carousel-item">Olympiades NSI</a>
+
+          <a href="projets.html#S3SAE" class="carousel-item">Plateforme de vote</a>
+          <a href="projets.html#portfolio" class="carousel-item">Portfolio</a>
+          <a href="projets.html#SAE1256" class="carousel-item">Suivi de films</a>
+          <a href="projets.html#cgj" class="carousel-item">Code Game Jam</a>
+          <a href="projets.html#comwave" class="carousel-item">ComWave</a>
+          <a href="projets.html#S101" class="carousel-item">Jeu C++ SDL2</a>
+          <a href="projets.html#billard" class="carousel-item">Billard 2D</a>
+          <a href="projets.html#nuitducode" class="carousel-item">Nuit du Code</a>
+          <a href="projets.html#olympiade" class="carousel-item">Olympiades NSI</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Engagements -->
+  <section class="engagements" id="engagements">
+    <div class="container">
+      <div class="section-label">/ Initiatives</div>
+      <h2 class="section-title">Ouverture <span class="accent">internationale</span></h2>
+      <div class="international-card">
+        <div class="intl-left">
+          <div class="intl-logo"><img src="../assets/Universitas_21_Global_Citizenship.png" alt="Logo Universitas 21 Global Citizenship"></div>
+        </div>
+        <div class="intl-body">
+          <div class="intl-meta">
+            <span class="intl-org">Universitas 21 × Common Purpose</span>
+            <span class="intl-date">2026</span>
+          </div>
+          <h3>Micro-credential U21 Global Citizens</h3>
+          <p>
+            Programme international de leadership en ligne, sur 3 semaines et entièrement en anglais,
+            avec des étudiants de 29 universités. Le travail portait sur les Objectifs de Développement Durable de l'ONU.
+          </p>
+          <div class="intl-tags">
+            <span>Leadership</span>
+            <span>ODD · ONU</span>
+            <span>En anglais</span>
+            <span>Micro-credential</span>
+          </div>
+          <div class="intl-links">
+            <button onclick="ouvrirModal()" class="intl-btn">Voir le certificat</button>
+            <a href="initiative.html" class="intl-link">Plus d'informations →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Section CENTRES D'INTÉRÊT -->
+  <section class="hobbies" id="hobbies">
+    <div class="container">
+      <div class="section-label">/ Centres d'intérêt</div>
+      <h2 class="section-title">En dehors <span class="accent">de l'info</span></h2>
+      <div class="hobbies-grid">
+        <div class="hobby-card">
+          <div class="hobby-icon">🎹</div>
+          <h3>Piano</h3>
+          <p>J'en joue régulièrement, et je gratte aussi un peu la guitare. Côté écoute, un peu de tout, selon l'humeur.</p>
+        </div>
+        <div class="hobby-card">
+          <div class="hobby-icon">🎮</div>
+          <h3>Jeux vidéo</h3>
+          <p>J'y joue depuis toujours, mais ce qui m'intéresse le plus, c'est de les fabriquer :
+            partir d'une idée et la voir tourner. C'est pour ça que je fais des game jams.</p>
+        </div>
+        <div class="hobby-card">
+          <div class="hobby-icon">🖐️</div>
+          <h3>Travaux manuels</h3>
+          <p>Maquettes de navires, Lego, bricolage, dessin, modélisation 3D : j'aime finir avec un objet concret entre les mains.</p>
+        </div>
+        <div class="hobby-card">
+          <div class="hobby-icon">📚</div>
+          <h3>Lecture</h3>
+          <p>Surtout des romans policiers et fantastiques. Je lis aussi des manhwas et des bandes dessinées.</p>
+        </div>
+        <div class="hobby-card">
+          <div class="hobby-icon">📷</div>
+          <h3>Photographie</h3>
+          <p>Des paysages et des animaux, la plupart du temps. Ce que je cherche, ce sont les jeux de lumière : un contre-jour, un reflet, une ombre.</p>
+        </div>
+        <div class="hobby-card">
+          <div class="hobby-icon">📜</div>
+          <h3>Histoire</h3>
+          <p>Surtout l'Antiquité et le XIXe siècle. J'ai aussi un faible pour l'histoire navale de la Seconde Guerre mondiale
+            (le Yamato, le Richelieu...), que je retrouve sur World of Warships depuis plus de 5 ans.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section CV -->
+  <section class="cv-section" id="cv">
+    <div class="container">
+      <div class="cv-inner">
+        <div>
+          <div class="section-label">/ Curriculum Vitae</div>
+          <h2 class="section-title">Mon <span class="accent">CV</span></h2>
+          <p>Formation, compétences, projets et expériences sur une page.</p>
+        </div>
+        <div class="cv-btns">
+          <a href="../assets/CV_Ham_Bastien_FR.pdf" class="btn-primary large" download>↓ CV en français (PDF)</a>
+          <a href="../assets/CV_Ham_Bastien_EN.pdf" class="btn-ghost" download>↓ English CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label">/ Contact</div>
+      <h2 class="section-title">On en <span class="accent">discute ?</span></h2>
+      <p class="contact-sub">Je cherche un stage en développement de 10 semaines minimum, entre le 3 mai et le 31 août 2027, en France ou à l'étranger. Une offre ou une question ? Écrivez-moi.</p>
+      <div class="contact-links">
+        <a href="mailto:pro.bastien.ham@protonmail.com" class="contact-item">
+          <span class="contact-icon">✉</span>
+          <span>pro.bastien.ham@protonmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/bastien-ham-fr/" target="_blank" class="contact-item">
+          <span class="contact-icon">in</span>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/Starg0ne" target="_blank" class="contact-item">
+          <span class="contact-icon">gh</span>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="nav-logo">BH<span class="dot">.</span></span>
+      <p>Bastien Ham · 2026</p>
+      <div class="footer-links">
+        <a href="https://github.com/Starg0ne" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/bastien-ham-fr/" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Certificat U21 (fenêtre qui s'ouvre avec "Voir le certificat") -->
+  <div id="diplome-modal" class="modal">
+    <img src="../assets/Certificat_U21_Global_Citizen_Ham_Bastien.png" alt="Certificat Universitas 21 Global Citizenship">
+    <p class="modal-hint">Cliquer ou faire défiler pour fermer</p>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
